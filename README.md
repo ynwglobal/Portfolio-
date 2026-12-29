@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://www.globalstats.xyz"><img src="https://img.shields.io/badge/GLOBALSTATS-Developer%20Portfolio-00D4A0?style=for-the-badge&labelColor=080B0A" alt="GlobalStats developer portfolio"/></a>
+  <a href="https://www.globalstats.xyz"><img src="https://img.shields.io/badge/GLOBALSTATS-Developer%20Portfolio-E50914?style=for-the-badge&labelColor=080B0A" alt="GlobalStats developer portfolio"/></a>
 </p>
 
-<h1 align="center">GlobalStats · Developer Portfolio</h1>
+<h1 align="center">Hey there! I'm ynwglobal 👋</h1>
+
+<h3 align="center">I run bots, and build and maintain back-end systems, front-ends and APIs.</h3>
 
 <p align="center"><strong>Web apps, APIs, Discord bots, and tools built for real people.</strong><br/>Full-stack development · automation · analytics · community tooling</p>
 
@@ -12,16 +14,20 @@
 
 ---
 
-## About
+## 👨🏻‍💻 About Me
 
-I’m **hbkvxncent** (**ynwglobal**), a full-stack developer and solo operator building web applications, public APIs, Discord bots, and automation tools. My work centers on useful features, clear interfaces, and dependable services.
+- 🤖 &nbsp; I run Discord bots and keep them online.
+- ⚙️ &nbsp; I develop and maintain back-end systems and public APIs.
+- 🎨 &nbsp; I build the front ends that go with them.
+- 🎬 &nbsp; Creator of **Stream Flix**.
+- 💼 &nbsp; Solo developer and operator behind **GlobalStats**.
 
 ## Featured project: Stream Flix
 
 Discover **Stream Flix**, the streaming project, from its main domain or mirror:
 
 <p align="center">
-  <a href="https://stream-flix-original.globalstats.xyz"><img src="https://img.shields.io/badge/OPEN-Stream%20Flix-00D4A0?style=for-the-badge&labelColor=080B0A" alt="Open Stream Flix"/></a>
+  <a href="https://stream-flix-original.globalstats.xyz"><img src="https://img.shields.io/badge/OPEN-Stream%20Flix-E50914?style=for-the-badge&labelColor=080B0A" alt="Open Stream Flix"/></a>
   <a href="https://stream-flix-original.netlify.app/"><img src="https://img.shields.io/badge/MIRROR-Netlify-4B9EFA?style=for-the-badge&labelColor=080B0A" alt="Stream Flix mirror"/></a>
 </p>
 
@@ -78,7 +84,68 @@ The live Discord widget can expose online members and presence information when 
 
 - [Open the Discord server](https://discord.globalstats.xyz)
 
-## Tech stack
+## 🛠 Tech Stack
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python logo" title="Python"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript logo" title="TypeScript"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript logo" title="JavaScript"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML logo" title="HTML"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=css" height="40" alt="CSS logo" title="CSS"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=svelte" height="40" alt="Svelte logo" title="Svelte"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=vue" height="40" alt="Vue logo" title="Vue"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=nuxtjs" height="40" alt="Nuxt logo" title="Nuxt"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=astro" height="40" alt="Astro logo" title="Astro"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=react" height="40" alt="React logo" title="React"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="Next.js logo" title="Next.js"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="Tailwind CSS logo" title="Tailwind CSS"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="Node.js logo" title="Node.js"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=fastapi" height="40" alt="FastAPI logo" title="FastAPI"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="Flask logo" title="Flask"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="PostgreSQL logo" title="PostgreSQL"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="MongoDB logo" title="MongoDB"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=redis" height="40" alt="Redis logo" title="Redis"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="Docker logo" title="Docker"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS logo" title="AWS"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=cloudflare" height="40" alt="Cloudflare logo" title="Cloudflare"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=vercel" height="40" alt="Vercel logo" title="Vercel"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="GitHub Actions logo" title="GitHub Actions"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="Bash logo" title="Bash"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=powershell" height="40" alt="PowerShell logo" title="PowerShell"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=discord" height="40" alt="Discord logo" title="Discord"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git logo" title="Git"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=linux" height="40" alt="Linux logo" title="Linux"/>
+  <img width="12"/>
+  <img src="https://skillicons.dev/icons?i=windows" height="40" alt="Windows logo" title="Windows"/>
+  <img width="12"/>
+</div>
 
 **Languages:** Python, TypeScript, JavaScript, HTML, CSS, SQL, Bash, PowerShell, Svelte, SvelteKit, Vue, Nuxt, Astro  
 **Web:** React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, Flask  
@@ -87,9 +154,35 @@ The live Discord widget can expose online members and presence information when 
 **Infrastructure:** Docker, AWS, Cloudflare, Vercel, GitHub Actions  
 **Tools:** Playwright, Selenium, REST, GraphQL, WebSockets, MCP
 
-<p align="center"><a href="https://github.com/ynwglobal"><img src="https://github-readme-stats.vercel.app/api?username=ynwglobal&show_icons=true&theme=dark&hide_border=true" alt="GitHub statistics for ynwglobal"/></a></p>
+## 📊 GitHub Stats
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=ynwglobal&color=00D4A0&style=flat-square" alt="Profile views"/></p>
+<p align="center">
+  <img src="profile/stats.svg" alt="GitHub statistics for ynwglobal"/>
+  <img src="profile/top-langs.svg" alt="Top languages for ynwglobal"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/ynwglobal?style=for-the-badge&color=E50914&labelColor=080B0A" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/ynwglobal?style=for-the-badge&color=E50914&labelColor=080B0A" alt="GitHub stars"/>
+</p>
+
+## 👾 Contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynwglobal/ynwglobal/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ynwglobal/ynwglobal/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/ynwglobal/ynwglobal/output/pacman-contribution-graph.svg">
+</picture>
+
+## 🤝🏻 Connect with Me
+
+<p>
+  <a href="https://discord.globalstats.xyz"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+  <a href="https://www.globalstats.xyz"><img src="https://img.shields.io/badge/Website-E50914?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="mailto:hbkvxncent@globalstats.xyz"><img src="https://img.shields.io/badge/Email-222222?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=ynwglobal&color=E50914&style=for-the-badge" alt="Profile views"/></p>
 
 ---
 
